@@ -60,7 +60,7 @@ Run the Streamlit app:
 streamlit run app.py
 
 Power BI Dashboard
-![Preview](SS_PowerBI)
+![Preview](SS_PowerBI.png)
 
 Streamlit App Preview
 ![Preview](image.png)
